@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   description: "Your favorite anime, all in one place.",
   authors: {
     name: "Sanidhya Kumar Verma",
-    url: "sanidhyy.name",
+    url: "sanidhyy.dev",
   },
   keywords: [
     "html",
